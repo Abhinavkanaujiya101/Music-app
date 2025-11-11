@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Science Lyrics Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="app-header">
+            <h1>🔬 Science Lyrics Generator 🎵</h1>
+            <p>Create poetic lyrics using scientific concepts and symbols</p>
+        </header>
+
+        <div class="controls">
+            <div class="control-group">
+                <label for="theme">Scientific Theme:</label>
+                <select id="theme">
+                    <option value="chemistry">Chemistry 🧪</option>
+                    <option value="physics">Physics ⚛️</option>
+                    <option value="math">Mathematics ∫</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label for="topic">Song Topic:</label>
+                <input type="text" id="topic" value="love" placeholder="love, life, hope...">
+            </div>
+
+            <div class="control-group">
+                <label for="lines">Lines:</label>
+                <input type="number" id="lines" value="4" min="2" max="8">
+            </div>
+
+            <button id="generateBtn">Generate Lyrics</button>
+        </div>
+
+        <div class="lyrics-output" id="lyricsOutput" style="display: none;">
+            <h3>Your Science Lyrics:</h3>
+            <pre id="lyricsText"></pre>
+            <button id="copyBtn">Copy Lyrics</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
